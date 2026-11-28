@@ -1,7 +1,7 @@
 // Public-safe content only. Do not store confidential future scripts or unreleased footage here.
 window.PM = {
   instagram: 'https://www.instagram.com/perfectlymessyseries/', // Official profile.
-  youtube: '', // Set when the official channel exists.
+  youtube: 'https://www.youtube.com/@perfectlymessyseries', // Official channel.
   trailerAt: '2026-11-29T21:00:00+05:30',
   trailerVideo: 'assets/trailer.mp4',
   trailerPoster: 'assets/trailer-cover.webp',
