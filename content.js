@@ -2,7 +2,11 @@
 window.PM = {
   instagram: 'https://www.instagram.com/perfectlymessyseries/', // Official profile.
   youtube: '', // Set when the official channel exists.
-  premiere: '2026-11-29T21:00:00+05:30',
+  trailerAt: '2026-11-29T21:00:00+05:30',
+  trailerVideo: 'assets/trailer.mp4',
+  trailerPoster: 'assets/trailer-cover.webp',
+  premiere: '2026-11-30T21:00:00+05:30',
+  releaseOffsets: [0,2,4],
   total: 40,
   episodes: [
     { title:"That's My Coffee", teaser:'One coffee. Two strangers. An unexpected encounter.', recap:'An accidental coffee mix-up brings Noah and Mira together.', noah:'An awkward encounter reveals his thoughtful side.', mira:'She meets Noah in a rather unexpected way.' },
