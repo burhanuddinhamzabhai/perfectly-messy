@@ -1,0 +1,21 @@
+// Public-safe content only. Do not store confidential future scripts or unreleased footage here.
+window.PM = {
+  instagram: 'https://www.instagram.com/perfectlymessyseries/', // Official profile.
+  youtube: '', // Set when the official channel exists.
+  premiere: '2026-11-29T21:00:00+05:30',
+  total: 40,
+  episodes: [
+    { title:"That's My Coffee", teaser:'One coffee. Two strangers. An unexpected encounter.', recap:'An accidental coffee mix-up brings Noah and Mira together.', noah:'An awkward encounter reveals his thoughtful side.', mira:'She meets Noah in a rather unexpected way.' },
+    { title:"It's Not a Date", teaser:'Some encounters are not entirely accidental.', recap:'A second encounter gives them a reason to exchange numbers.' },
+    { title:'Should I Text First?', teaser:'Sometimes doing nothing takes a surprising amount of effort.', recap:'Both wait for the other to send the first message.' },
+    { title:'The Three Dots', teaser:'Three little dots can mean a lot.', recap:'Their first messages are full of anticipation and overthinking.' },
+    { title:'Our First Date', teaser:'The best plans rarely go exactly to plan.', recap:'Rain changes their plans, but not their interest in seeing each other.' },
+    { title:"I'm Not Hungry", teaser:'Some things are meant to be shared. Apparently.', recap:'A meal together reveals the familiar comedy of sharing food.' },
+    { title:'Who Pays the Bill?', teaser:'An ordinary bill becomes an awkward moment.', recap:'An unexpectedly funny payment dilemma interrupts their meal.' },
+    { title:'Good Morning', teaser:'Two people. Two very different morning routines.', recap:'Their different routines make staying connected a little complicated.' },
+    { title:'What Are We?', teaser:'Some questions are harder to ask than they seem.', recap:'They acknowledge that their connection is more than friendship.', noah:'He begins to acknowledge what Mira means to him.', mira:'She is willing to speak honestly about their connection.' },
+    { title:'The First Argument', teaser:'Not everything is really about the coffee.', recap:'A cancelled plan exposes different expectations and leaves an argument unresolved.', noah:'He is learning that good intentions do not always make someone feel considered.', mira:'She wants her time and feelings to be taken seriously.' },
+    { title:"I'm Fine", teaser:'The same two words can mean very different things.' },
+    { title:'The Apology', teaser:'Sometimes the hardest thing is finding the right words.' }
+  ]
+};
