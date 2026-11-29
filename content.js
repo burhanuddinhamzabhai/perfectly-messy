@@ -8,6 +8,7 @@ window.PM = {
   premiere: '2026-11-30T21:00:00+05:30',
   releaseOffsets: [0,2,4],
   total: 40,
+  recurringCharacters: [{ id:'ben', debutEpisode:13, name:'Ben', age:26, role:'THE QUICK-WITTED FRIEND', traits:'Observant · Outgoing · Quick-witted', portrait:'assets/ben.webp', alt:'Ben, wearing round glasses, a mustard overshirt and dark jeans', description:"Noah's closest friend. He knows Noah's embarrassing habits, teases both friends with ease, and is loyal enough to challenge Noah when it matters. His relationship advice is occasionally questionable." }],
   episodes: [
     { title:"That's My Coffee", teaser:'One coffee. Two strangers. An unexpected encounter.', recap:'An accidental coffee mix-up brings Noah and Mira together.', noah:'An awkward encounter reveals his thoughtful side.', mira:'She meets Noah in a rather unexpected way.' },
     { title:"It's Not a Date", teaser:'Some encounters are not entirely accidental.', recap:'A second encounter gives them a reason to exchange numbers.' },
@@ -20,6 +21,7 @@ window.PM = {
     { title:'What Are We?', teaser:'Some questions are harder to ask than they seem.', recap:'They acknowledge that their connection is more than friendship.', noah:'He begins to acknowledge what Mira means to him.', mira:'She is willing to speak honestly about their connection.' },
     { title:'The First Argument', teaser:'Not everything is really about the coffee.', recap:'A cancelled plan exposes different expectations and leaves an argument unresolved.', noah:'He is learning that good intentions do not always make someone feel considered.', mira:'She wants her time and feelings to be taken seriously.' },
     { title:"I'm Fine", teaser:'The same two words can mean very different things.' },
-    { title:'The Apology', teaser:'Sometimes the hardest thing is finding the right words.' }
+    { title:'The Apology', teaser:'Sometimes the hardest thing is finding the right words.' },
+    { title:'Meeting My Friends', teaser:'Meeting friends can reveal a whole new side of someone.', recap:"Noah's closest friend Ben is introduced." }
   ]
 };
