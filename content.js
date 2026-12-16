@@ -17,7 +17,7 @@ window.PM = {
     { title:'Our First Date', teaser:'The best plans rarely go exactly to plan.', recap:'Rain changes their plans, but not their interest in seeing each other.' },
     { title:"I'm Not Hungry", teaser:'Some things are meant to be shared. Apparently.', recap:'A meal together reveals the familiar comedy of sharing food.' },
     { title:'Who Pays the Bill?', teaser:'An ordinary bill becomes an awkward moment.', recap:'An unexpectedly funny payment dilemma interrupts their meal.' },
-    { title:'Good Morning', teaser:'Two people. Two very different morning routines.', recap:'Their different routines make staying connected a little complicated.' },
+    { title:'What Should I Wear?', teaser:'One date. Too many outfits. And a message that never comes.', recap:'Mira tries on several outfits for her date and grows impatient waiting for Noah, who finally arrives with flowers.' },
     { title:'What Are We?', teaser:'Some questions are harder to ask than they seem.', recap:'They acknowledge that their connection is more than friendship.', noah:'He begins to acknowledge what Mira means to him.', mira:'She is willing to speak honestly about their connection.' },
     { title:'The First Argument', teaser:'Not everything is really about the coffee.', recap:'A cancelled plan exposes different expectations and leaves an argument unresolved.', noah:'He is learning that good intentions do not always make someone feel considered.', mira:'She wants her time and feelings to be taken seriously.' },
     { title:"I'm Fine", teaser:'The same two words can mean very different things.' },
