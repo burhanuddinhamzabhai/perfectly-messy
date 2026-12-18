@@ -18,7 +18,7 @@ window.PM = {
     { title:"I'm Not Hungry", teaser:'Some things are meant to be shared. Apparently.', recap:'A meal together reveals the familiar comedy of sharing food.' },
     { title:'Who Pays the Bill?', teaser:'An ordinary bill becomes an awkward moment.', recap:'An unexpectedly funny payment dilemma interrupts their meal.' },
     { title:'What Should I Wear?', teaser:'One date. Too many outfits. And a message that never comes.', recap:'Mira tries on several outfits for her date and grows impatient waiting for Noah, who finally arrives with flowers.' },
-    { title:'What Are We?', teaser:'Some questions are harder to ask than they seem.', recap:'They acknowledge that their connection is more than friendship.', noah:'He begins to acknowledge what Mira means to him.', mira:'She is willing to speak honestly about their connection.' },
+    { title:'The Other Girl', teaser:'One familiar face. One unexpected companion. One very bad assumption.', recap:"Mira mistakes Noah's sister for another date, leading to a splash of water and an awkward introduction.", noah:'He clears up an unexpected misunderstanding.', mira:'She learns the embarrassment of jumping to conclusions.' },
     { title:'The First Argument', teaser:'Not everything is really about the coffee.', recap:'A cancelled plan exposes different expectations and leaves an argument unresolved.', noah:'He is learning that good intentions do not always make someone feel considered.', mira:'She wants her time and feelings to be taken seriously.' },
     { title:"I'm Fine", teaser:'The same two words can mean very different things.' },
     { title:'The Apology', teaser:'Sometimes the hardest thing is finding the right words.' },
